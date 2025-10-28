@@ -1,0 +1,47 @@
+body{
+    background-color: #24353F;
+}
+.box{
+    background-color: #24353F;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0);
+}
+.box h1{
+    color: #18A2B8;
+    letter-spacing: 1.2px;
+    font-weight: 400;
+}
+.forms{
+    background-color: #24353F;
+    color: white;
+}
+.forms:focus{
+    background-color: #24353F;
+    color: white;
+    border-color: rgb(30, 169, 255);
+    box-shadow: none;
+}
+button{
+    border: 1px solid #18A2B8;
+    background-color: #24353F;
+    color: #18A2B8;
+    border-radius: 3px;
+}
+button:hover{
+    border: 1px solid #18A2B8;
+    background-color: #18A2B8;
+    color: white;
+}
+p{
+    color: white;
+}
+p a{
+    color: white;
+    text-decoration: none;
+}
+p a:hover{
+    color: white;
+    text-decoration: underline;
+}
+.shad{
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.595);
+}
